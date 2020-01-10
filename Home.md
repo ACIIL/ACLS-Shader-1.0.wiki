@@ -4,6 +4,6 @@ Particular importance is viewing here:
 I value the academic behaviour of knowledge trackback.
   
 ### Installation
-* Way 1 ) : Goto and release and latest asset package: https://github.com/ACIIL/ACLS-Shader/releases Install in your unity project. Package manager would place/override in `\Assets\Shaders\aciil\ACLS`. If its asking to override in unexpected locations please purge your old files and reinstall.  
+* Way 1 ) : Go to releases and grab the latest asset package: https://github.com/ACIIL/ACLS-Shader/releases . Install in your unity project. Package manager would place/override in `\Assets\Shaders\aciil\ACLS`. If its asking to override in unexpected locations please purge your old files and reinstall.  
 
 * Way 2 ): You can directly download the source from github under "Clone or download" and manually move files in your project. This action may make updating harder however.
