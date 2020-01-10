@@ -21,12 +21,12 @@ We all been humbled to network and problem solve together. This list extends wel
 * Noe				- https://vrcat.club/threads/updated-29-5-18-noenoe-shaders.157/
 * TCL				- https://github.com/TCL987
 * Hhotatea		- https://github.com/HhotateA
+* Kaj                   - https://github.com/DarthShader
 * Frostbyte
 * RetroGeo
 * Neen
 * Hakanai
 * 1001
-* Kaj
 * Error.mdl
 * Mel0n
 * SCRN
