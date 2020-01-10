@@ -1,7 +1,6 @@
 ### Citations
-Particular important is viewing here:
+Particular importance is viewing here:
 #### [References & Citations](https://github.com/ACIIL/ACLS-Shader/wiki/References-&-Citations)  
-  
 I value the academic behaviour of knowledge trackback.
   
 ### Installation
