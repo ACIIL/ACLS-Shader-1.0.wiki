@@ -4,28 +4,28 @@ I believe we all work and learn together and grow together. I rightful must cite
   
 ### Support credits to friends and acquaintances. 
 We all been humbled to network and problem solve together. This list extends well beyond who i can recall:
-* Merlin			- https://github.com/Merlin-san
-* Xiexe			- https://github.com/Xiexe
+* Merlin	- https://github.com/Merlin-san
+* Xiexe	        - https://github.com/Xiexe
 * Cubedparadox	- https://github.com/cubedparadox
-* Red Mage		- https://github.com/AkaiMage
+* Red Mage	- https://github.com/AkaiMage
 * ScruffyRules	- https://github.com/ScruffyRules
-* Cibbi			- https://github.com/Cibbi
-* Silent			- https://gitlab.com/s-ilent
-* Lyuma 			- https://github.com/lyuma
-* Desunyan		- https://github.com/Shii2
-* Netri			- https://github.com/netri
-* Poiyomi 		- https://github.com/poiyomi
-* Reflex1124		- https://github.com/reflex1124
-* Synqark			- https://github.com/synqark
-* Rhyperior		- https://github.com/Rhyperi
-* Noe				- https://vrcat.club/threads/updated-29-5-18-noenoe-shaders.157/
-* TCL				- https://github.com/TCL987
-* Hhotatea		- https://github.com/HhotateA
-* Kaj                   - https://github.com/DarthShader
+* Cibbi		- https://github.com/Cibbi
+* Silent	- https://gitlab.com/s-ilent
+* Lyuma 	- https://github.com/lyuma
+* Desunyan	- https://github.com/Shii2
+* Netri		- https://github.com/netri
+* Poiyomi 	- https://github.com/poiyomi
+* Reflex1124	- https://github.com/reflex1124
+* Synqark	- https://github.com/synqark
+* Rhyperior	- https://github.com/Rhyperi
+* Noe		- https://vrcat.club/threads/updated-29-5-18-noenoe-shaders.157/
+* TCL		- https://github.com/TCL987
+* Hhotatea	- https://github.com/HhotateA
+* Kaj           - https://github.com/DarthShader
+* Hakanai       - https://github.com/trejkaz
 * Frostbyte
 * RetroGeo
 * Neen
-* Hakanai
 * 1001
 * Error.mdl
 * Mel0n
