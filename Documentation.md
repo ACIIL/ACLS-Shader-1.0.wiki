@@ -16,3 +16,10 @@ The default settings are a demo suggestion for most basics settings and you shou
 MMD models typically uses toon ramps and matcap. You have the tools to remap these with ACLS. Split the mesh materials as each matcap and ramp was used. Matcaps should be set as type: Diffuse. Specular, or Emission, please set you matcap in similar appearance.  
 The toon ramp "texture" is not used directly instead you must convert the typical 3 tones into the slider based tone system in ACLS. To do this color pick the primary colors into the Forward/Core/Backward color block and then set the _Step_ and _Feature_ settings to match the ramp.  
 To mask matcap features, these mask share  the primary true dynamic effects: Use the diffuse matcap mask, specular mask, and emission mask to control the matcap visibility per material.
+
+
+### Alpha
+Its important to use the right shader variants for alpha effects:
+* Use `ACLS_Toon_AlphaTransparent` for emotive alpha surfaces (like face blushes) or panels over solids ONLY. Do not apply on hull or materials that lay on itself or simlar it will not sort! This is using alpha test queue and limited in sorting. Repeat do not let the material mesh lay on itself.
+* Use `ACLS_Toon_AlphaTransparent_Dither` for alpha that needs to self sort! This effect, well visibly limited with a screen space dither pattern is a powerful compromise. Your editor needs MSAA enabled for the dither effect to scale smoothly. Understand how use use MSAA settings in your project or game.
+* Currently there is no true transparency in this shader as shadows are a factor which needs inclusion.
