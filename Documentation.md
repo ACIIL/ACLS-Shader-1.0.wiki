@@ -22,5 +22,6 @@ To mask matcap features, these mask share  the primary true dynamic effects: Use
 Its important to use the right shader variants for alpha effects:
 * Use `ACLS_Toon_AlphaTransparent` for emotive alpha surfaces (like face blushes) or panels over solids ONLY. Do not apply on hull or materials that lay on itself or simlar it will not sort! This is using alpha test queue and limited in sorting. Repeat do not let the material mesh lay on itself.
 * Use `ACLS_Toon_AlphaTransparent_Dither` for alpha that needs to self sort! This effect, well visibly limited with a screen space dither pattern is a powerful compromise. Your editor needs MSAA enabled for the dither effect to scale smoothly. Understand how use use MSAA settings in your project or game.
-* Currently there is no true transparency in this shader as shadows are a factor which needs inclusion.
-You will need to play with the `zwrite` setting depending on context, usually keep it on unless you need to worry about background layering.
+* Currently there is no true transparency in this shader as shadows are a factor which needs inclusion.  
+
+Play with the `zwrite` setting depending on context, usually keep it on unless you need to worry about background layering.
