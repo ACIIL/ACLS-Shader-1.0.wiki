@@ -13,6 +13,6 @@ You should also grasp how to setup Unity scene lights. Understand how to use dir
 The default settings are a demo suggestion for most basics settings and you should play with them. To begin study the differences between diffuse toon ramps, specular shine, environmental reflections, rim lighting, matcaps, and emission. Try and shut them all off, and then enable and try to make them exaggerated.
 
 ### Importing a mmd effect
-MMD models typically uses toon ramps and matcap. You have the tools to remap these with ACLS. Split the mesh materials as each matcap and ramp was used. Matcaps bet set as type: Diffuse,Specular, or Emission, please set you matcap in similar appearance.  
+MMD models typically uses toon ramps and matcap. You have the tools to remap these with ACLS. Split the mesh materials as each matcap and ramp was used. Matcaps should be set as type: Diffuse. Specular, or Emission, please set you matcap in similar appearance.  
 The texture toon ramp is not used directly instead you must convert the typical 3 tones into the slider based tone system in ACLS. To do this Color pick the primary colors into the Forward/Core/Backward color properties and then set the _Step_ and _Feature_ settings to match the ramp.  
 To mask matcaps these share mask share the primary true dynamic effects: Use the diffuse matcap mask, specular mask, and emission mask to control the matcap visibility per material.
