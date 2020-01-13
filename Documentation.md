@@ -2,7 +2,7 @@
  
 This shader will not automatically look good without some artistic knowledge of lighting. The default settings are a demo suggestion for most basics settings to extend from. I cannot soften this blow learning.
 
-This shader looks before for 2 to 5 tone at styles, you can do hard or soft tones and pick different levels of realism with the specular settings and rims. As well as use matcaps to borrow "baked" setups without effort.
+This shader looks best for 2 to 5 tone toon styles, you can do hard or soft tones and pick different levels of realism with the specular settings and rims. As well as use matcaps to borrow "baked" setups without effort.
 
 ### What you need to begin
 Understand how toon lighting emulates the art, understand how Unity Standard Specular works. You should have knowledge balance between None Physically Based Rendering (NPR) and Physically Based Rendering (PBR) light concepts. 
