@@ -14,7 +14,7 @@ The default settings are a demo suggestion for most basics settings and you shou
 
 ### Importing a mmd effect
 MMD models typically uses toon ramps and matcap. You have the tools to remap these with ACLS. Split the mesh materials as each matcap and ramp was used. Matcaps should be set as type: Diffuse. Specular, or Emission, please set you matcap in similar appearance.  
-The toon ramp "texture" is not used directly instead you must convert the typical 3 tones into the slider based tone system in ACLS. To do this color pick the primary colors into the Forward/Core/Backward color block and then set the _Step_ and _Feature_ settings to match the ramp.  
+The toon ramp "texture" is not used directly instead you must convert the typical 3 tones into the slider based tone system in ACLS. To do this color pick the primary colors into the Forward/Core/Backward color blocks and then set the _Step_ and _Feature_ settings to match the ramp.  
 To mask matcap features, these mask share  the primary true dynamic effects: Use the diffuse matcap mask, specular mask, and emission mask to control the matcap visibility per material.
 
 
