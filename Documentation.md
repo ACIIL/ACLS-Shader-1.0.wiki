@@ -6,7 +6,7 @@ This shader looks best for 2 to 5 tone toon styles, you can do hard or soft tone
 
 ### What you need to begin
 Understand how toon lighting emulates the art, understand how Unity Standard Specular works. You should have knowledge balancing between None Physically Based Rendering (NPR) and Physically Based Rendering (PBR) light concepts. 
-You should also grasp how to setup Unity scene lights. Understand how to use direct lights and point & spot lights, understand how to set ambient baked colors (GI) and setup light probes, and how to setup a skybox or reflection probes, all in purpose for debugging your shader settings and calibrate. I recommended nearly white settings in your scene.
+You should also grasp how to setup Unity scene lights. Understand how to use direct lights and point & spot lights, understand how to set ambient baked colors (GI) and setup light probes, and how to setup a skybox or reflection probes, all in purpose for debugging your shader settings and calibrate. I recommended nearly white settings in your scene. Test lights with and without shadows.
 
 
 ### Setup for beginners
