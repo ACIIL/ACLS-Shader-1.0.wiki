@@ -2,7 +2,7 @@
 ![ACLS Shader Defaults (Center) Standard Shader to the sides.](https://user-images.githubusercontent.com/6478388/72403171-7928ac80-370e-11ea-9959-3a7163007e0a.png)
 ![ACLS Settings.](https://user-images.githubusercontent.com/6478388/72403286-c442bf80-370e-11ea-8cd2-c38d5a5de760.png)
 
-### Typical models i work with and setup appearances myself. These are Verifying types of MMD's, Game Models, Commercial models, etc.
+### Typical models i work with and setup appearances myself. These are verifying types of MMD's, Game Models, Commercial models, etc.
 Direct light with shadows.  
 ![Direct Light Typical](https://user-images.githubusercontent.com/6478388/72403333-f48a5e00-370e-11ea-8765-9eab9d3cef5d.png)
 In Direct light shadows. Observe controlled darkness per avatar  
