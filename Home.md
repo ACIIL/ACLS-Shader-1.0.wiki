@@ -1,8 +1,10 @@
-### Preview
+### Preview  
+
 ACLS Shader Defaults (Center) Standard Shader to the sides.  
 ![ACLS Shader Defaults (Center) Standard Shader to the sides.](https://user-images.githubusercontent.com/6478388/72403171-7928ac80-370e-11ea-9959-3a7163007e0a.png)
+
 ACLS Settings.  
-![ACLS Settings.](https://user-images.githubusercontent.com/6478388/72403286-c442bf80-370e-11ea-8cd2-c38d5a5de760.png)
+![ACLS Settings.](https://user-images.githubusercontent.com/6478388/72405377-dd02a380-3715-11ea-95df-5fab6d237f91.png)
 
 ### Typical models i work with and setup appearances myself. These are verifying types of MMD's, Game Models, Commercial models, etc.
 Direct light with shadows.  
@@ -10,8 +12,8 @@ Direct light with shadows.
 In Direct light shadows. Observe controlled darkness per avatar  
 
 ![In shadows. Observe controlled darkness per avatar](https://user-images.githubusercontent.com/6478388/72403362-09ff8800-370f-11ea-810d-643559a0a589.png)
-ACLS is reactive to ambient baked light and will find most intense light. 
- 
+
+ACLS is reactive to ambient baked light (GI) and will find most intense light direction. 
 ![Tones are Reactive to Ambient bake (GI). Watch light direction match the Glow panel.](https://user-images.githubusercontent.com/6478388/72403400-26032980-370f-11ea-8a33-2e84c2d66786.png)
 
 When all lights direction sources are gone view camera is the final light direction source.  
