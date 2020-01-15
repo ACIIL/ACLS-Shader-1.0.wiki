@@ -12,7 +12,7 @@ In Direct light shadows. Observe controlled darkness per avatar
 ![In shadows. Observe controlled darkness per avatar](https://user-images.githubusercontent.com/6478388/72403362-09ff8800-370f-11ea-810d-643559a0a589.png)
 ACLS is reactive to ambient baked light and will find most intense light. 
  
-![Tones are Reactive to Ambient bake. Watch light direction match the Glow panel.](https://user-images.githubusercontent.com/6478388/72403400-26032980-370f-11ea-8a33-2e84c2d66786.png)
+![Tones are Reactive to Ambient bake (GI). Watch light direction match the Glow panel.](https://user-images.githubusercontent.com/6478388/72403400-26032980-370f-11ea-8a33-2e84c2d66786.png)
 
 When all lights direction sources are gone view camera is the final light direction source.  
 ![When all lights systems are this is the final appearance.](https://user-images.githubusercontent.com/6478388/72403429-429f6180-370f-11ea-8935-cbf494bb0106.png)
