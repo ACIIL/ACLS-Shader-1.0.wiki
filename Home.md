@@ -1,4 +1,10 @@
-
+### Preview
+![ACLS Shader Defaults (Center) Standard Shader to the sides.](https://user-images.githubusercontent.com/6478388/72403171-7928ac80-370e-11ea-9959-3a7163007e0a.png)
+![ACLS Settings.](https://user-images.githubusercontent.com/6478388/72403286-c442bf80-370e-11ea-8cd2-c38d5a5de760.png)
+![Direct Light Typical](https://user-images.githubusercontent.com/6478388/72403333-f48a5e00-370e-11ea-8765-9eab9d3cef5d.png)
+![In shadows. Observe Controlled Darkess per avatar](https://user-images.githubusercontent.com/6478388/72403362-09ff8800-370f-11ea-810d-643559a0a589.png)
+![Tones are Reactive to Ambient bake. Watch light direction match the Glow panel.](https://user-images.githubusercontent.com/6478388/72403400-26032980-370f-11ea-8a33-2e84c2d66786.png)
+![When all lights systems are this is the final appearance.](https://user-images.githubusercontent.com/6478388/72403429-429f6180-370f-11ea-8935-cbf494bb0106.png)
 
 ### Citations
 Particular importance is viewing Citations. I value the academic behaviour of knowledge trace back.
