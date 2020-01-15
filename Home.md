@@ -1,3 +1,5 @@
+![ACLS Shader Defaults (Center) Standard Shader to the sides.](https://imgur.com/RuI2n3q)
+
 ### Citations
 Particular importance is viewing Citations. I value the academic behaviour of knowledge trace back.
 #### [References & Citations](https://github.com/ACIIL/ACLS-Shader/wiki/References-&-Citations)  
