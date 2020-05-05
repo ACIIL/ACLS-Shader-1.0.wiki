@@ -23,6 +23,7 @@ We all been humbled to network and problem solve together. This list extends wel
 * Hhotatea	- https://github.com/HhotateA
 * Kaj           - https://github.com/DarthShader
 * Hakanai       - https://github.com/trejkaz
+* lox9973
 * Frostbyte
 * RetroGeo
 * Neen
