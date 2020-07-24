@@ -4,6 +4,7 @@ I believe we all work and learn together and grow together. I rightful must cite
   
 ### Support credits to friends and acquaintances. 
 We all been humbled to network and problem solve together. This list extends well beyond who i can recall:
+* Morioh        - https://gitlab.com/xMorioh/moriohs-toon-shader
 * Merlin	- https://github.com/Merlin-san
 * Xiexe	        - https://github.com/Xiexe
 * Cubedparadox	- https://github.com/cubedparadox
