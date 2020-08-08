@@ -4,8 +4,11 @@ ACLS Shader Defaults (Center) Standard Shader to the sides.
 ![ACLS Shader Defaults (Center) Standard Shader to the sides.](https://user-images.githubusercontent.com/6478388/72403171-7928ac80-370e-11ea-9959-3a7163007e0a.png)
 
 ACLS Settings.  
-![ACLS Settings.](https://user-images.githubusercontent.com/6478388/72405377-dd02a380-3715-11ea-95df-5fab6d237f91.png)
-
+![Unity_2020-08-08_07-26-22](https://user-images.githubusercontent.com/6478388/89711783-a1e1ef00-d949-11ea-9dbd-8011f5832b66.png) ![Unity_2020-08-08_07-14-29](https://user-images.githubusercontent.com/6478388/89711802-c63dcb80-d949-11ea-8d7b-88cf98ca301c.png) ![Unity_2020-08-08_07-15-55](https://user-images.githubusercontent.com/6478388/89711804-cc33ac80-d949-11ea-9889-78fe4b7bd52b.png) ![Unity_2020-08-08_07-18-06](https://user-images.githubusercontent.com/6478388/89711805-ce960680-d949-11ea-8d76-f206468816cf.png) 
+![Unity_2020-08-08_07-18-48](https://user-images.githubusercontent.com/6478388/89711807-d190f700-d949-11ea-8f24-8fa1035ccdac.png)
+![Unity_2020-08-08_07-19-47](https://user-images.githubusercontent.com/6478388/89711808-d48be780-d949-11ea-84cd-977f5c6a1d8a.png) 
+![Unity_2020-08-08_07-20-42](https://user-images.githubusercontent.com/6478388/89711811-d81f6e80-d949-11ea-9f25-cc995a408841.png) 
+![Unity_2020-08-08_07-21-57](https://user-images.githubusercontent.com/6478388/89711817-dce42280-d949-11ea-87a1-bbe6925963a7.png) 
 ### Typical models i work with and setup appearances myself. These are verifying types of MMD's, Game Models, Commercial models, etc.
 Direct light with shadows.  
 ![Direct Light Typical](https://user-images.githubusercontent.com/6478388/72403333-f48a5e00-370e-11ea-8765-9eab9d3cef5d.png)
