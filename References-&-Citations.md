@@ -38,7 +38,8 @@ We all been humbled to network and problem solve together. This list extends wel
 * Syaro
   
 ### General References 
-Maintainers of insightful and powerful industry standards in NPR rendering and Unity HLSL. My upmost respect for the free and open knowledge they import for technical artists and the industry. (C)Unity Technologies Japan/UCL. My code base takes concepts from UTS2 (v.2.0.4+):  
+My code base takes concepts from UTS2 (v.2.0.4+)  (C)Unity Technologies Japan/UCL:   
+Maintainers of insightful and powerful industry standards in NPR rendering and Unity HLSL. My upmost respect for the free and open knowledge they import for technical artists and the industry.
 https://github.com/unity3d-jp/UnityChanToonShaderVer2_Project  
 
 Mihoyo company whos toony methods alongside UTS2 been inspiring and guides my experimental development:  
