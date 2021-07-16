@@ -5,9 +5,15 @@ I believe we all work and learn together and grow together. I rightful must cite
 ### Support credits to friends and acquaintances. 
 We all been humbled to network and problem solve together. This list extends well beyond who i can recall:
 * Morioh        - https://gitlab.com/xMorioh/moriohs-toon-shader
+* Kaj           - https://github.com/DarthShader
+* Hhotatea	- https://github.com/HhotateA
+* Netri		- https://github.com/netri
+* Reflex1124	- https://github.com/reflex1124
+* Synqark	- https://github.com/synqark
 * Dj Lukis.LT   - https://github.com/lukis101/VRCUnityStuffs
 * Merlin	- https://github.com/Merlin-san
 * Xiexe	        - https://github.com/Xiexe
+* Poiyomi 	- https://github.com/poiyomi
 * Cubedparadox	- https://github.com/cubedparadox
 * Red Mage	- https://github.com/AkaiMage
 * ScruffyRules	- https://github.com/ScruffyRules
@@ -15,22 +21,16 @@ We all been humbled to network and problem solve together. This list extends wel
 * Silent	- https://gitlab.com/s-ilent
 * Lyuma 	- https://github.com/lyuma
 * Desunyan	- https://github.com/Shii2
-* Netri		- https://github.com/netri
-* Poiyomi 	- https://github.com/poiyomi
-* Reflex1124	- https://github.com/reflex1124
-* Synqark	- https://github.com/synqark
 * Rhyperior	- https://github.com/Rhyperi
 * Noe		- https://vrcat.club/threads/updated-29-5-18-noenoe-shaders.157/
 * TCL		- https://github.com/TCL987
-* Hhotatea	- https://github.com/HhotateA
-* Kaj           - https://github.com/DarthShader
 * Hakanai       - https://github.com/trejkaz
+* Error.mdl
 * lox9973
 * Frostbyte
 * RetroGeo
 * Neen
 * 1001
-* Error.mdl
 * Mel0n
 * SCRN
 * Kittenji
@@ -43,7 +43,7 @@ My code base takes concepts from UTS2 (v.2.0.4+)  (C)Unity Technologies Japan/UC
 Maintainers of insightful and powerful industry standards in NPR rendering and Unity HLSL. My upmost respect for the free and open knowledge they import for technical artists and the industry.
 https://github.com/unity3d-jp/UnityChanToonShaderVer2_Project  
 
-Kaj Shader optimizer
+Kaj Shader optimizer  
 https://github.com/DarthShader/Kaj-Unity-Shaders
 
 Mihoyo company whos toony methods alongside UTS2 been inspiring and guides my experimental development:  
