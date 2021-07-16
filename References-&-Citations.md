@@ -43,6 +43,9 @@ My code base takes concepts from UTS2 (v.2.0.4+)  (C)Unity Technologies Japan/UC
 Maintainers of insightful and powerful industry standards in NPR rendering and Unity HLSL. My upmost respect for the free and open knowledge they import for technical artists and the industry.
 https://github.com/unity3d-jp/UnityChanToonShaderVer2_Project  
 
+Kaj Shader optimizer
+https://github.com/DarthShader/Kaj-Unity-Shaders
+
 Mihoyo company whos toony methods alongside UTS2 been inspiring and guides my experimental development:  
 https://youtu.be/egHSE0dpWRw  
 https://www.slideshare.net/UnityTechnologiesJapan002/unite-tokyo-20183rd  
