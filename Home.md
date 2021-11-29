@@ -11,7 +11,7 @@ ACLS Settings.
 ![Unity_2020-08-08_07-21-57](https://user-images.githubusercontent.com/6478388/89711817-dce42280-d949-11ea-87a1-bbe6925963a7.png) 
 ### Model Demos
 Typical models i work with and setup appearances myself. These are verifying types of MMD's, Game Models, Commercial models, etc.
-Direct light with shadows.  
+Direct light with shadows. See my Twitter and Discord for more examples.
 ![Direct Light Typical](https://user-images.githubusercontent.com/6478388/72403333-f48a5e00-370e-11ea-8765-9eab9d3cef5d.png)
 In Direct light shadows. Observe controlled darkness per avatar  
 
