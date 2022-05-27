@@ -52,6 +52,9 @@ https://www.slideshare.net/UnityTechnologiesJapan002/unite-tokyo-20183rd
 https://zhuanlan.zhihu.com/p/37001473  
 https://cgworld.jp/feature/201809-cgw241hs-houkai3rd02.html 
 
+Disney BRDF Explorer.
+https://github.com/wdas/brdf
+
 Excellent break downs for Unity shader rendering for newcomers. All rounded and helpful:  
 https://catlikecoding.com/unity/tutorials/  
 https://www.patreon.com/minionsart  
