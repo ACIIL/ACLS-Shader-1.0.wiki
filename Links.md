@@ -1,6 +1,6 @@
 ## Ways to contact me and support
 
-Discord - https://discord.gg/EQJsCFe4Cd  
+Discord (ACiiL's Discord) - https://discord.gg/EQJsCFe4Cd  
 Twitter - https://twitter.com/__aciil  
 Github - https://github.com/ACIIL  
   
